@@ -1,0 +1,13 @@
+﻿Array Coherence Test - JRI Protocol
+====================================
+
+Input: [0, 1, , 4, 6, , , 9, 8, 6, , 12, 6, 0, 9, .1, .]
+
+Expanded for pattern matching:
+0 1  4 6   9 8 6  12 6 0 9 .1 .
+
+Contradictions to resolve:
+- Primes present: , , ,  (should be non-prime list)
+- Decimals present: .1, . (should be integers only)
+
+Applying JRI recursion rules...

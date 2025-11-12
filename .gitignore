@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+*.aux
+*.log
+*.out
+*.pdf
+*.synctex.gz
+.DS_Store
+.idea/
+.vscode/

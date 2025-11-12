@@ -1,0 +1,14 @@
+﻿{
+  "rules": [
+    {
+      "description": "Remove metaphysical language",
+      "pattern": "\\b(spirit|soul|divine|source)\\b",
+      "replacement": "system"
+    },
+    {
+      "description": "Replace 'truth' with 'empirical consistency'",
+      "pattern": "\\btruth\\b",
+      "replacement": "empirical consistency"
+    }
+  ]
+}

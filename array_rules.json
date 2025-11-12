@@ -1,0 +1,29 @@
+﻿{
+  "rules": [
+    {
+      "description": "Remove prime 2",
+      "pattern": "\\b2\\b",
+      "replacement": ""
+    },
+    {
+      "description": "Remove prime 3",
+      "pattern": "\\b3\\b",
+      "replacement": ""
+    },
+    {
+      "description": "Remove prime 5",
+      "pattern": "\\b5\\b",
+      "replacement": ""
+    },
+    {
+      "description": "Remove prime 7",
+      "pattern": "\\b7\\b",
+      "replacement": ""
+    },
+    {
+      "description": "Remove decimals",
+      "pattern": "\\d+\\.\\d+",
+      "replacement": ""
+    }
+  ]
+}
